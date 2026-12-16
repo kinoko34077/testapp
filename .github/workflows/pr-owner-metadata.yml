@@ -27,6 +27,6 @@ jobs:
           path: trusted-base
           persist-credentials: false
       - name: Execute owner-admitted central metadata release
-        uses: kinoko34077/devflow/actions/reference-verify@685a52ad3aee0ba9c268eb85fe7ac501ca0e262f
+        uses: kinoko34077/devflow/actions/reference-verify@3192e2183fdf8ce846ba46963264f4dc4fa5e883
         with:
           mode: dynamic-metadata
